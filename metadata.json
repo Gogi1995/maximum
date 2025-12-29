@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Maximum English School - Elena Finke",
+  "description": "Многостраничный продающий сайт школы английского языка Елены Леонидовны Финке. Фокус на персональный подход, онлайн-обучение и высокую конверсию.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
